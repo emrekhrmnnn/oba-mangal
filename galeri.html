@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html class="dark" lang="tr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OBA Et & Mangal — Galeri & Atmosfer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@400,1&display=swap" rel="stylesheet"/>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #131313; color: #e5e2e1; font-family: 'Plus Jakarta Sans', sans-serif; }
+  .nav-link { font-family: 'Noto Serif', serif; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #9a9a9a; transition: color 0.3s ease; position: relative; padding: 4px 0; }
+  .nav-link:hover { color: #e5e2e1; }
+  .nav-link.active { color: #d32f2f; }
+  .nav-link.active::after { content: ''; position: absolute; bottom: -2px; left: 0; right: 0; height: 1px; background: #d32f2f; }
+  .btn-fire { display: inline-block; background: #d32f2f; color: #fff2f0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 10px 24px; border-radius: 2px; transition: all 0.3s cubic-bezier(0.4,0,0.2,1); }
+  .btn-fire:hover { background: #b71c1c; box-shadow: 0 0 20px rgba(211,47,47,0.4); }
+  .divider { width: 48px; height: 1px; background: #d32f2f; }
+  .mobile-menu { display: none; }
+  .mobile-menu.open { display: block; }
+  .gallery-item { position: relative; overflow: hidden; border-radius: 2px; border: 1px solid rgba(255,255,255,0.05); cursor: pointer; background: #1c1b1b; transition: border-color 0.4s ease, box-shadow 0.4s ease; }
+  .gallery-item:hover { border-color: rgba(211,47,47,0.35); box-shadow: 0 0 28px rgba(211,47,47,0.12); }
+  .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s cubic-bezier(0.4,0,0.2,1), opacity 0.4s ease; opacity: 0.8; }
+  .gallery-item:hover img { transform: scale(1.05); opacity: 1; }
+  .gallery-label { position: absolute; bottom: 0; left: 0; right: 0; padding: 16px; background: linear-gradient(to top, rgba(19,19,19,0.95) 0%, transparent 100%); opacity: 0; transition: opacity 0.35s ease; transform: translateY(4px); transition: all 0.35s ease; }
+  .gallery-item:hover .gallery-label { opacity: 1; transform: translateY(0); }
+  .material-symbols-outlined { font-family: 'Material Symbols Outlined'; font-weight: normal; font-style: normal; font-size: 24px; line-height: 1; letter-spacing: normal; text-transform: none; display: inline-block; white-space: nowrap; direction: ltr; -webkit-font-smoothing: antialiased; }
+</style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+<!-- HEADER -->
+<header class="fixed top-0 w-full z-50 bg-neutral-950/90 backdrop-blur-md border-b border-white/5 h-20 flex items-center">
+  <div class="w-full max-w-7xl mx-auto px-6 md:px-8 flex items-center justify-between">
+    <a href="index.html" class="font-serif text-xl font-bold tracking-tighter" style="color:#d32f2f">OBA ET &amp; MANGAL</a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html" class="nav-link">Ana Sayfa</a>
+      <a href="menu.html" class="nav-link">Menü</a>
+      <a href="eglence.html" class="nav-link">Eğlence</a>
+      <a href="galeri.html" class="nav-link active">Galeri</a>
+      <a href="iletisim.html" class="nav-link">İletişim</a>
+    </nav>
+    <a href="iletisim.html" class="hidden md:block btn-fire">Rezervasyon</a>
+    <button onclick="document.getElementById('mobileMenu').classList.toggle('open')" class="md:hidden" style="color:#e5e2e1">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+  </div>
+  <div id="mobileMenu" class="mobile-menu absolute top-20 left-0 w-full bg-neutral-950 border-b border-white/5 py-6 px-6">
+    <nav class="flex flex-col gap-5">
+      <a href="index.html" class="nav-link">Ana Sayfa</a>
+      <a href="menu.html" class="nav-link">Menü</a>
+      <a href="eglence.html" class="nav-link">Eğlence</a>
+      <a href="galeri.html" class="nav-link active">Galeri</a>
+      <a href="iletisim.html" class="nav-link">İletişim</a>
+      <a href="iletisim.html" class="btn-fire self-start mt-2">Rezervasyon</a>
+    </nav>
+  </div>
+</header>
+
+<main class="flex-grow pt-32 pb-20 px-6 md:px-8">
+
+  <!-- PAGE HEADER -->
+  <div class="max-w-7xl mx-auto mb-12 flex flex-col gap-3">
+    <div class="divider"></div>
+    <span class="font-sans text-xs uppercase tracking-widest" style="color:#d32f2f">OBA Et &amp; Mangal</span>
+    <h1 class="font-serif font-bold" style="font-size:clamp(2.2rem,5vw,3.5rem);color:#e5e2e1;line-height:1.1">Galeri &amp; Atmosfer</h1>
+    <p class="font-sans text-base" style="color:#c6c6c7;max-width:560px">Izgaranın primal enerjisini, canlı müziğin ritmini ve paylaşılan anların sıcaklığını keşfedin.</p>
+  </div>
+
+  <!-- GALLERY BENTO GRID -->
+  <div class="max-w-7xl mx-auto" style="display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:12px">
+
+    <!-- Live Music — spans 2 cols, 2 rows -->
+    <div class="gallery-item" style="grid-column:span 2;grid-row:span 2;height:624px">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfwNt2VGNdig1dIa-Ajr6WNIULQtLBwca7vTEy7br1dOn3L3uwFQXB8uTtt-vrHn-k8Npp_tkj1WkyO5xfBW05Qwmn5CmY7-PpdKPJwl3gDJQb7EdENnaYwWZMlAGcFf95s3iq9C24ymYdOuVrnH-EbCc1H57-mhmsdkIEdW_7oPr_kfrjMDCd8QuB8IK8sN2tc1u8nw2qSTi5bEZ28T8ielb0WhBiMrD03H5tTJGkXErXNfCVy96QFU5w3k_m9Bg_NNejs0z8QwM" alt="Canlı Müzik"/>
+      <div class="gallery-label">
+        <span class="inline-block font-sans font-bold text-[10px] uppercase tracking-widest px-3 py-1 rounded-full mb-2" style="background:#20201f;border:1px solid rgba(211,47,47,0.3);color:#d32f2f">Canlı Müzik</span>
+        <div class="font-serif text-xl font-bold" style="color:#e5e2e1">Ritim &amp; Duman</div>
+      </div>
+    </div>
+
+    <!-- Grill — 1 col, 1 row -->
+    <div class="gallery-item" style="height:306px">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2eYcPML599CKk6Tp6gx37uDXDOQhrlE4uz0FhdjW8xG-xpxc5qdAV5XX6Bzcn1IYd8M1XnmBEyQESZSlXsJBPPc-DWLlO4gJJZ1McEtJjMa72vnO1KLSo0nhRQ5mvaYSMe8mYbpJMwgR76eXG2sZuZEdGrLrznojhkaFpK4El1FT-O5xdgFV6nFsCqVRQevFUg5jCvhbeYJazDl5_KuON7vjFqcIGa1ZGGqhc_jnZ9sEkTukXnHVxYXs2FeCirF9Ny3C7dp14KaE" alt="Kendin Pişir"/>
+      <div class="gallery-label">
+        <span class="font-sans font-bold text-xs uppercase tracking-widest" style="color:#d32f2f">Kendin Pişir</span>
+      </div>
+    </div>
+
+    <!-- Interior — 1 col, 1 row -->
+    <div class="gallery-item" style="height:306px">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsDUg0yZp1uo0Nw6WGrIVmrXmuNM9XIgwDZpK8ekZnBqtN17UMRe2c01MxYzd-WdPHGSkhceH1iNpsjGeXgj3Y-mi7nzkuiel7EMIuCKah08-RTK5Lh25HDKAp6xF_T0XD56yuDvxGA1VajT0hW5PJqmt7XbYjohtx1ll3b__bPc-GHyzPjGWIm01zSvOLSpSxVEpDS3q4zPTv0nAlikmuRR_XupPSvABokCiB7ycB6_hl4BJzp9inbo4rGCAEnceH-XxV2OzzLow" alt="Salonumuz"/>
+      <div class="gallery-label">
+        <span class="font-sans font-bold text-xs uppercase tracking-widest" style="color:#c6c6c7">Salonumuz</span>
+      </div>
+    </div>
+
+    <!-- Fire/Chef — 1 col, 2 rows -->
+    <div class="gallery-item" style="grid-row:span 2;height:624px">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv5sKTP4TK_MFIEkKK0tdiip6E9S3uxgFtz5fpoykHijikqfsq-2JlJ8uoHIFY38wy4LicuxuvPjEq2q5aVLH3lDn82vmEIyWhwtT1SxJpO7yIKJ_2BtpxlqYgq5EzCKzAxGMqZStwILcDsRDl1VJLlLrijYyF-U4ouxvig8GUOlpitVK6QFIn3bUyfue6Hgs98NRuNPSvSAt2xWmBUqCB5qNhUzomWfy8hkNW6NqCMT2wBLVU7IhKnhl8DjtBMKZwEVE_jwLZxbQ" alt="Ateşin Ustalığı"/>
+      <div class="gallery-label">
+        <span class="inline-block font-sans font-bold text-[10px] uppercase tracking-widest px-3 py-1 rounded-full mb-2" style="background:#20201f;border:1px solid rgba(211,47,47,0.3);color:#d32f2f">Ateşin Ustalığı</span>
+        <div class="font-serif text-xl font-bold" style="color:#e5e2e1">Ateşin Hakimi</div>
+      </div>
+    </div>
+
+    <!-- Guests — 2 cols -->
+    <div class="gallery-item" style="grid-column:span 2;height:306px">
+      <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEr1DVMR0sg3HKMZsqqQ8Ufy-wn4LDtWrpzNAJ0POM9Mmb-Kvirld_XJF0LaKiNeSbUejRCeuVW6R-_5rIEYvS68U6_Vuq4PugAyZ7U6QJNFnSxRyZVWld3ychecpgEbVVGVNis7ohxAnu1i7I-yRcDnGi20UMyJVMGTrltL5pYom3mkApoiM2VQgK3PAmZKM0AUVAeIz3-Z3VgteZb6Jew5QuRhRPiu_DVlkBtUHGCU3DL9UjKNiAUI7kcBjt6oRDmQQTkBoCixA" alt="Paylaşılan Anlar"/>
+      <div class="gallery-label">
+        <span class="font-sans font-bold text-xs uppercase tracking-widest" style="color:#c6c6c7">Paylaşılan Anlar</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Mobile fallback grid (shown only on small screens) -->
+  <div class="md:hidden mt-4 grid grid-cols-1 gap-4" style="display:none">
+    <!-- handled by the above with responsive would need JS; keep desktop grid -->
+  </div>
+
+  <!-- CTA -->
+  <div class="max-w-7xl mx-auto mt-16 text-center flex flex-col items-center gap-6">
+    <div class="divider mx-auto"></div>
+    <h2 class="font-serif text-2xl font-bold" style="color:#e5e2e1">Deneyimi Yaşayın</h2>
+    <p class="font-sans text-base" style="color:#c6c6c7">Masanızı rezerve edin, en iyi kalite et ve eğlence sizi bekliyor.</p>
+    <a href="iletisim.html" class="btn-fire" style="box-shadow:0 0 24px rgba(211,47,47,0.3)">Rezervasyon Yap</a>
+  </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer style="background:#0a0a0a;border-top:1px solid rgba(255,255,255,0.05);padding:48px 0;margin-top:80px">
+  <div class="max-w-7xl mx-auto px-6 md:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+    <div class="flex flex-col gap-3">
+      <div class="font-serif text-lg font-bold text-white">OBA ET &amp; MANGAL</div>
+      <p class="font-serif text-xs tracking-widest italic" style="color:#525252;text-transform:uppercase">"Yanlış Yolda Değil, Lezzet Peşinde!"</p>
+      <p class="font-sans text-xs mt-2" style="color:#404040">© 2025 OBA Et &amp; Mangal. Tüm hakları saklıdır.</p>
+    </div>
+    <div class="flex flex-col gap-2 items-center md:items-start">
+      <div class="font-sans text-xs font-bold uppercase tracking-widest mb-1" style="color:#d32f2f">Hızlı Erişim</div>
+      <a href="menu.html" class="font-sans text-xs hover:text-white transition-colors" style="color:#525252">Menü</a>
+      <a href="eglence.html" class="font-sans text-xs hover:text-white transition-colors" style="color:#525252">Eğlence &amp; Etkinlikler</a>
+      <a href="galeri.html" class="font-sans text-xs hover:text-white transition-colors" style="color:#525252">Galeri</a>
+      <a href="iletisim.html" class="font-sans text-xs hover:text-white transition-colors" style="color:#525252">İletişim &amp; Rezervasyon</a>
+    </div>
+    <div class="flex flex-col gap-2 items-center md:items-start">
+      <div class="font-sans text-xs font-bold uppercase tracking-widest mb-1" style="color:#d32f2f">İletişim</div>
+      <a href="tel:+905071889826" class="font-sans text-xs hover:text-white transition-colors" style="color:#525252">+90 (507) 188 98 26</a>
+      <p class="font-sans text-xs" style="color:#525252">İnciraltı, Haydar Aliyev Bulvarı No:29, İzmir</p>
+      <p class="font-sans text-xs" style="color:#525252">Her Gün 12:00 — 00:00</p>
+      <a href="https://www.instagram.com/obamangalinciralti/" target="_blank" class="font-sans text-xs transition-colors" style="color:#525252">@obamangalinciralti</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
